@@ -20,7 +20,7 @@ No. It runs only through Xbox Developer Mode on your own console.
 ## Using the app
 
 ### Does the mouse work?
-No. In testing, the Xbox did not pass mouse input to this kind of app, so the app is built for a **controller** and a **keyboard**. Any pointer you may see on the console is the Xbox's own and the app switches it off.
+No. In testing, the Xbox did not pass mouse input to this kind of app, so the app is built for a **controller** and a **keyboard**. The app also tells the Xbox it never needs an on-screen pointer, so none should appear.
 
 ### Does a keyboard work?
 Yes. Arrow keys, Enter and Esc move around, and there are shortcuts for play/pause, seeking, mute, speed and jumping. See [Controls](Controls).
@@ -30,6 +30,12 @@ Press **View** on the controller, or **F2** (or the backtick key) on a keyboard.
 
 ### How do I save a favorite YouTuber?
 Play one of their videos, open the [Favorites](Favorites) menu with **F3** or by clicking the right stick, and press **A** or **Enter** on the *Add* row.
+
+### How do I save a video for later?
+Play it, open the [Watch Later](Watch-Later) menu with **F10**, and press **A** or **Enter** on the *Add* row. Your place in the video is saved too.
+
+### How will I know there is a new version?
+A few seconds after the app starts it checks your GitHub releases and shows a message if a newer one exists. You can also use **Check for updates now** in the ReVanced Menu. You install the new version yourself.
 
 ### Do I need a PC?
 No. The app can be installed from a phone through the Device Portal, and it can be built entirely on GitHub from a phone.

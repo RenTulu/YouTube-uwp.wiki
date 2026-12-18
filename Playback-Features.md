@@ -31,13 +31,33 @@ On a keyboard, the number keys jump through the video: **0** is the start, **5**
 
 ## Sleep timer
 
-The **sleep timer** pauses the video after a time you choose: **15, 30, 60, 90 or 120 minutes**.
+The **sleep timer** pauses the video after a time you choose: **End of video**, or **15, 30, 60, 90 or 120 minutes**. **End of video** pauses when the current video is about to finish, which stops it from rolling into the next one.
 
 - Pick a time in the menu. A message confirms the timer started.
 - When the time is up, the video is **paused** and a message appears.
 - The timer resets to **Off** each time the app starts.
 
 It pauses the video; it does not turn off your Xbox or close the app.
+
+## Speed for a single channel
+
+Favorites can each have their own speed. See [Favorites](Favorites#set-a-playback-speed-for-a-channel).
+
+## On-screen extras
+
+| Setting | What it does |
+|---|---|
+| **Show the video title when a video starts** | Shows the title and channel for a few seconds. |
+| **Show a clock on screen** | A small clock in a corner of the screen. |
+| **Show a thin progress bar at the bottom** | A slim bar showing how far through the video you are. |
+| **Pause the video while a menu is open** | Pauses while a menu is open and resumes when you close it. |
+
+## Info keys
+
+| Key | What it shows |
+|---|---|
+| **I** | The video's title, channel, speed and position |
+| **T** | The time left, when the video will end, and the time now |
 
 ## Other keyboard playback keys
 

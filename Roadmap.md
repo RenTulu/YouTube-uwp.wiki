@@ -14,12 +14,22 @@ A running list of what is done, planned and imagined. Tick a box with `[x]` when
 - [x] A GitHub Release on every build
 - [x] Favorites menu, first version (add, remove and list favorite channels with **F3**)
 - [x] Controller shortcut for Favorites (click the right stick)
+- [x] Choose your own keys and controller buttons for opening each menu
+- [x] Watch Later list that remembers where you were in each video
+- [x] Per-channel playback speed (in Favorites)
+- [x] Menu colors and size, an on-screen clock and a progress bar
+- [x] Sleep timer option for the end of the video
+- [x] Search fix: shortcuts no longer interfere with typing
+- [x] Update notice (checks your GitHub releases)
+- [x] Support server QR code in the README and the menu
+- [x] Menu scrolling fix, with page jumps for long lists
+- [x] Sturdier code: features are isolated so one failure cannot stop the rest
+- [x] On-screen pointer turned off for good (pointer mode set to WhenRequested)
 
 ## Planned
 
 - [ ] **Favorites: reliable jump to a channel.** The menu and saving work, but the address style for opening a channel page is still experimental (routes A, B and C). Confirm the real one with *Show the current address*.
 - [ ] Favorites: reorder, rename and save more than channels (videos, playlists)
-- [ ] Choose your own keys for opening each menu
 
 ### Favorites: what is built and what is next
 
@@ -33,13 +43,12 @@ Still to do: confirm how the TV interface addresses a channel page so that openi
 
 ## Ideas
 
-- [ ] Watch Later / quick playlist key
-- [ ] Per-channel settings (speed, SponsorBlock on or off)
+- [ ] Per-channel SponsorBlock on or off
 - [ ] Hide channels or keywords from the feed
 - [ ] Video quality picker
 - [ ] Export and import settings and favorites
-- [ ] Menu size and color options
-- [ ] Automatically dismiss "Are you still watching?" prompts
+- [ ] Custom menu colors beyond the four presets
+- [ ] Confirm and harden the "Are you still watching?" dismiss option on a real console
 
 ## Add your own
 

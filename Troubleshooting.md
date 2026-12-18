@@ -28,16 +28,21 @@ Find your problem below. Errors are grouped into installing, launching, using th
 | A video will not play | Ad blocking interfering with this video. | Turn **Block ads** off, then **Backup ad skipper** off, one at a time. |
 | The menu does not open | The page has not finished loading, or the button was missed. | Wait for YouTube to finish loading and try **View**, **F2** and the backtick key. |
 | The menu opens as an empty black bar | A bug in an older build. | Update to the latest release. |
-| The menu opens but is cut off | The list is longer than the screen. | Keep pressing down; the menu scrolls. |
+| The menu opens but is cut off, or **scrolling gets stuck** | An older build lost its scroll position and could be cut off at a larger menu size. | Update to the latest release. The menu now keeps its place, always keeps the highlighted row on screen, and has page jumps (**LB / RB**, **Page Up / Page Down**, **Home / End**). |
 | Ads still appear | Ad blocking is best effort. | Make sure **Block ads** and **Backup ad skipper** are on, restart the app, or use YouTube Premium. See [Ad Blocking](Ad-Blocking). |
 | No sound after an ad | An old build did not restore volume. | Update to the latest release. |
 | SponsorBlock never skips | The video may have no segments, or there is no internet. | Check the main SponsorBlock switch, turn on the "Skipped" message, and confirm the console is online. See [SponsorBlock](SponsorBlock). |
 | Shorts still show | Hide Shorts is best effort. | Go back to the home screen after switching it on, or restart the app. |
 | My settings disappeared | The app was uninstalled or reinstalled. | Settings are stored with the app. Set them again, or note them before updating. |
 | Opening a favorite does nothing or shows the wrong page | The channel address style is still experimental. | In the ReVanced Menu change **Channel route** to B or C and try again. See [Favorites](Favorites#if-opening-a-favorite-does-not-work). |
+| A favorite shows as **Unnamed channel** | The channel's name was not in the video's data. | Browse a bit (the home feed or the channel's videos) and reopen Favorites; the name fills in automatically. |
 | "Play a video first" when adding a favorite | The app has not seen a channel yet. | Start any video, then open the Favorites menu and add it. |
+| A **pointer or cursor shows on screen** | An older build let the Xbox show its own mouse pointer over the page. | Update to the latest release. The app now tells the Xbox it never needs a pointer. |
+| A feature stopped working and a message said it was **turned off after repeated errors** | One feature in the app's script kept failing, so it switched itself off to protect everything else. | Restart the app. Use **Show recent errors** in the ReVanced Menu to see the last error. |
+| No update message appears | The repository's releases are private, or the console has no internet. | Make the repository public, or check for updates manually with **Check for updates now**. |
 | The mouse or a cursor does nothing | The mouse is not supported. | See the [FAQ](FAQ#does-the-mouse-work). |
-| Keyboard shortcuts do nothing | You may be typing in a text box, or the page does not have focus. | Click away from the search box and press the key again. The app gives the page focus after it loads. |
+| **Letters, spaces or Backspace do the wrong thing when typing in search** | An older build treated typing as shortcuts. | Update to the latest release. Shortcuts now stay out of the way whenever a text box has focus or you are on the search screen. You can also set **Keyboard shortcuts** to *Off*. |
+| Keyboard shortcuts do nothing | By default they only work while a video is open, you may be typing in a text box, or the page does not have focus. | Click away from the search box and press the key again. The app gives the page focus after it loads. |
 
 ## Building on GitHub
 

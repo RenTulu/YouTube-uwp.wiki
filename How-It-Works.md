@@ -63,6 +63,17 @@ flowchart LR
 | App to script | calls `__ytMenu()` | Toggle the menu. |
 | App to script | calls `__ytBack()` | Send a Back key press. |
 
+## Reliability
+
+- Every feature in the script runs inside a safety wrapper. If one throws an error, the error is logged and the rest keep working. After 25 errors from the same feature it switches itself off and says so.
+- The controller loop always schedules its next check before doing any work, so one bad frame cannot stop controller input.
+- Cleaning YouTube's data never gets in the page's way: if the cleaning fails, the page receives the original data.
+- The **Show recent errors** menu item reads the error log.
+
+## Updates
+
+At startup the app asks GitHub for the newest release of the repository set in `MainPage.xaml.cs` (`UpdateRepo`) and compares its version with the version it is running. Builds are numbered `1.0.<run number>.0`, so a higher release number means a newer build.
+
 ## Security notes
 
 - The app only fetches from the SponsorBlock service and loads the YouTube TV page.

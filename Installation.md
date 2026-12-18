@@ -45,7 +45,9 @@ Developer Mode is switched on with Microsoft's **Dev Mode Activation** app on th
 
 ## Updating
 
-Each release has a higher version number than the one before it, so the Xbox normally treats a new release as an update.
+The app checks your GitHub releases a few seconds after it starts and shows a message like "Update available: v1.0.20 (you have 1.0.12)" when a newer version exists. You can also check any time from the ReVanced Menu with **Check for updates now**. The check only works if the repository's releases are public.
+
+You install the new version yourself. Each release has a higher version number than the one before it, so the Xbox normally treats a new release as an update.
 
 If the install is refused:
 

@@ -10,6 +10,7 @@
 - [SponsorBlock](SponsorBlock)
 - [Playback Features](Playback-Features)
 - [Favorites](Favorites)
+- [Watch Later](Watch-Later)
 
 **Help**
 - [Troubleshooting](Troubleshooting)

@@ -69,6 +69,10 @@ case 'n':
 
 `v` is the current video. `toast('text', milliseconds)` shows a short message.
 
+## Menu keys and buttons
+
+The keys and buttons that open the menus come from four settings: `menuKey`, `favKey`, `menuPad` and `favPad`. To add another choice, add it to that row's list in `ITEMS`. Controller buttons also need an entry in `PAD_BUTTONS` (name to button number).
+
 ## Add a controller button
 
 Controller code is in the `poll` function. Standard button numbers: 0 A, 1 B, 2 X, 3 Y, 4 LB, 5 RB, 6 LT, 7 RT, 8 View, 9 Menu, 12 to 15 the D-pad. Look at how the LB and RB seek code remembers the previous state so a button press only fires once.
@@ -86,6 +90,17 @@ In the same file, edit `StartUrl`.
 1. In `MainPage.xaml.cs`, add the category name to the `SbCategories` list.
 2. In `patcher.js`, add a setting and push the category name inside `sbCats()`.
 
+## Keep features from breaking each other
+
+Wrap new timers and handlers with the helpers near the top of `patcher.js`:
+
+```js
+every('my-feature', 1000, () => { /* runs every second */ });
+window.addEventListener('keydown', guard('my-keys', (e) => { /* ... */ }), true);
+```
+
+`guard` catches errors, logs them for **Show recent errors**, and switches the feature off after repeated failures. `every` is a guarded `setInterval`.
+
 ## Things to keep in mind
 
 - **Do not use `innerHTML`.** YouTube's pages block it. Build elements with `createElement` and `textContent` instead.
@@ -96,4 +111,4 @@ In the same file, edit `StartUrl`.
 
 ## Changing app details
 
-The app name, logo files and version are in `Package.appxmanifest`. The workflow already renames the app and sets the version, so you usually do not need to edit them by hand. See [Building From Source](Building-From-Source).
+The app name, logo files and version are in `Package.appxmanifest`. The repository checked for updates is the `UpdateRepo` constant in `MainPage.xaml.cs`. The workflow already renames the app and sets the version, so you usually do not need to edit them by hand. See [Building From Source](Building-From-Source).
